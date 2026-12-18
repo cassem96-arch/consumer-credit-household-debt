@@ -1,0 +1,78 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "TOTALSL",
+      "name": "Total Consumer Credit",
+      "frequency": "Monthly, millions of dollars",
+      "url": "https://fred.stlouisfed.org/series/TOTALSL",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TOTALSL",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1943-01-01",
+      "last_observation": "2026-10-01",
+      "rows": 1006,
+      "sha256": "754520ddfd39b927868ae8be1dbcea249e6fa75933f41611a87264a74670ce7c"
+    },
+    {
+      "series_id": "REVOLSL",
+      "name": "Revolving Credit (Cards)",
+      "frequency": "Monthly, millions of dollars",
+      "url": "https://fred.stlouisfed.org/series/REVOLSL",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=REVOLSL",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1968-01-01",
+      "last_observation": "2026-10-01",
+      "rows": 706,
+      "sha256": "c5cc0bea07a295d9ac70f4a2c88fd1ca132f19266836153967fea2fa0347803b"
+    },
+    {
+      "series_id": "NONREVSL",
+      "name": "Nonrevolving Consumer Credit",
+      "frequency": "Monthly, millions of dollars",
+      "url": "https://fred.stlouisfed.org/series/NONREVSL",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NONREVSL",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1943-01-01",
+      "last_observation": "2026-10-01",
+      "rows": 1006,
+      "sha256": "824e745f08a9d4e42ef91934e488d0a83c2d4e817dbabe5ddfafa5f9bb154dd0"
+    },
+    {
+      "series_id": "CONSUMER",
+      "name": "Bank Consumer Loans",
+      "frequency": "Monthly, billions of dollars",
+      "url": "https://fred.stlouisfed.org/series/CONSUMER",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CONSUMER",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1947-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 959,
+      "sha256": "2564e21e692e544ffdbcc4decdc96cb027d497fecf171e3e4ba3e7f87e525db6"
+    },
+    {
+      "series_id": "BUSLOANS",
+      "name": "Bank C&I Business Loans",
+      "frequency": "Monthly, billions of dollars",
+      "url": "https://fred.stlouisfed.org/series/BUSLOANS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BUSLOANS",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1947-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 959,
+      "sha256": "0cbad7c9b732386605ece67a2dad2ff492ebc27f951e338438e7c2a7095641a9"
+    },
+    {
+      "series_id": "REALLN",
+      "name": "Bank Real Estate Loans",
+      "frequency": "Monthly, billions of dollars",
+      "url": "https://fred.stlouisfed.org/series/REALLN",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=REALLN",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1947-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 959,
+      "sha256": "1f40e389ba7a1a6827b22b3d31a4c3ebf4f94b5be193ec3406ba5db430560d13"
+    }
+  ]
+}

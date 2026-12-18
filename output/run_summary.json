@@ -1,0 +1,31 @@
+{
+  "cleaning": {
+    "frequency": "monthly",
+    "warmup_start": "2023-01-01",
+    "analysis_start": "2024-01-01",
+    "common_end_date": "2026-10-01",
+    "rows_loaded": 47,
+    "holiday_rows_dropped": 0,
+    "partial_rows_after_end_dropped": 1,
+    "leading_na_rows_dropped": 0,
+    "ffill_counts": {
+      "TOTALSL": 0,
+      "REVOLSL": 0,
+      "NONREVSL": 0,
+      "CONSUMER": 0,
+      "BUSLOANS": 0,
+      "REALLN": 0
+    },
+    "total_ffilled_cells": 0,
+    "rows_kept_with_warmup": 46,
+    "obs_in_window": 34,
+    "missing_values_remaining": 0
+  },
+  "regime_cuts": {
+    "regime_series": "REVOLSL",
+    "regime_label": "Revolving Credit",
+    "q33": 1316369.91,
+    "q67": 1338182.22
+  },
+  "primary_series": "REVOLSL"
+}

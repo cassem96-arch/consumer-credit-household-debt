@@ -1,0 +1,7 @@
+series_id,series_name,period_min,period_max,worst_drawdown,worst_drawdown_date
+BUSLOANS,Bank C&I Business Loans,2657.3406,2995.8284,-0.048695,2025-04-01
+CONSUMER,Bank Consumer Loans,1816.1003,1932.09,-0.057069,2025-01-01
+NONREVSL,Nonrevolving Consumer Credit,3650263.95,3863098.49,-0.019695,2024-12-01
+REALLN,Bank Real Estate Loans,5554.7068,5856.8667,-0.000405,2024-06-01
+REVOLSL,Revolving Credit (Cards),1292802.44,1364235.38,-0.044092,2025-03-01
+TOTALSL,Total Consumer Credit,4947229.57,5224398.15,-0.024521,2024-12-01

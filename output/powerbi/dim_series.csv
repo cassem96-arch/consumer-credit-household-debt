@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+TOTALSL,Total Consumer Credit,$M,pct,"Monthly, millions of dollars",False,False
+REVOLSL,Revolving Credit (Cards),$M,pct,"Monthly, millions of dollars",True,True
+NONREVSL,Nonrevolving Consumer Credit,$M,pct,"Monthly, millions of dollars",False,False
+CONSUMER,Bank Consumer Loans,$B,pct,"Monthly, billions of dollars",False,False
+BUSLOANS,Bank C&I Business Loans,$B,pct,"Monthly, billions of dollars",False,False
+REALLN,Bank Real Estate Loans,$B,pct,"Monthly, billions of dollars",False,False
